@@ -43,6 +43,7 @@ Sources · No. of Sources · Last Updated
 | **OpenStreetMap** (Overpass API) | every `place_of_worship` with religion hindu / jain / buddhist, plus temples mapped without a religion tag, `building=temple` and historic temples — district by district | free |
 | **Wikidata** | temples per district (fast map-box search) + deity, heritage status, inception, images, Divya Desam / Paadal Petra / Jyotirlinga… | free |
 | **Overture Maps** (Places) | open POI data from Meta, Microsoft, Foursquare… — temple categories in South India, latest monthly release read with DuckDB; duplicates of mapped temples are merged | free (CDLA-Permissive-2.0 / Apache-2.0 / CC0) |
+| **Overture (Oct 2026 snapshot)** | `data/raw/overture_2026-10/` — the 2026-11 release dropped ~6,600 Karnataka temples, so the October release is kept; places still in the newer release are merged, the rest are marked *"not in later release"* in Description | same licence |
 | **GeoNames** | gazetteer temples / shrines (feature codes TMPL, SHRN, MSTY, PGDA) with exact state | free (CC BY 4.0) |
 | **ASI** | list of Centrally Protected Monuments — flags ASI-protected temples, adds edict / inscription sites | public list |
 | **OSM villages / towns** | nearest village or town (within 4 km) fills *City / Village* for temples without an address | free |

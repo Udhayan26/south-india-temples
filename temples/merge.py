@@ -297,12 +297,34 @@ def _add_by_locality(m: "Merger", path) -> None:
             m.add(row)
 
 
+def _seen_nearby(m: "Merger", row: dict, max_m: float, min_sim: float) -> bool:
+    try:
+        lat, lon = float(row["latitude"]), float(row["longitude"])
+    except (TypeError, ValueError):
+        return False
+    reach = int(max_m / (CELL * 111000)) + 1
+    ci, cj = _cell(lat, lon)
+    for di in range(-reach, reach + 1):
+        for dj in range(-reach, reach + 1):
+            for gi in m.grid.get((ci + di, cj + dj), ()):
+                for o in m.groups[gi]:
+                    if o.get("latitude") and dist_m((lat, lon), (float(o["latitude"]), float(o["longitude"]))) <= max_m \
+                            and similar(row["name"], o.get("name", "")) >= min_sim:
+                        return True
+    return False
+
+
 def build_master() -> list[dict]:
     m = Merger()
-    for src in ("osm", "wikidata", "geonames", "overture"):
+    # overture_2026-10: snapshot of the October release, kept because the November release
+    # dropped ~6,600 Karnataka temples; places still in the new release merge as duplicates
+    for src in ("osm", "wikidata", "geonames", "overture", "overture_2026-10"):
         for p in sorted((RAW / src).rglob("*.csv")):
             for row in read_rows(p):
-                m.add(_upgrade(row))
+                row = _upgrade(row)
+                if src == "overture_2026-10" and _seen_nearby(m, row, 1500, 0.85):
+                    continue     # still in the newer release, just moved: not a second temple
+                m.add(row)
     _add_by_locality(m, RAW / "asi" / "cpm.csv")
     for kind in ("govt", "private"):
         for row in manual.load(kind):

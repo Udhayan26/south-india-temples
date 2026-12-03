@@ -46,6 +46,30 @@ REGION = {
 _REGION = {alias: code for code, al in REGION.items() for alias in al}
 
 
+def state_from_pin(pin: str):
+    """Indian PIN code -> state. Overture's 2026-11 release dropped the state from most
+    addresses, but the PIN code is usually there. 605/609 (Puducherry and Tamil Nadu share
+    them) and 673/533 (Mahe, Yanam) are left to the nearest-temple rule in the merge."""
+    m = re.match(r"\s*(\d{3})\s?(\d{3})\s*$", pin or "")
+    if not m:
+        return None
+    p3 = m.group(1)
+    if p3 in ("605", "609", "673", "533"):
+        return None
+    p2 = int(p3[:2])
+    if p2 == 50:
+        return "IN-TG"
+    if 51 <= p2 <= 53:
+        return "IN-AP"
+    if 56 <= p2 <= 59:
+        return "IN-KA"
+    if 60 <= p2 <= 64:
+        return "IN-TN"
+    if 67 <= p2 <= 69:
+        return "IN-KL"
+    return "OTHER"
+
+
 def latest_release() -> str:
     r = session().get(BUCKET, params={"list-type": "2", "prefix": "release/", "delimiter": "/"}, timeout=60)
     r.raise_for_status()
@@ -110,6 +134,10 @@ def fetch() -> int:
             continue                      # trusts, associations, halls without "temple" in the name
         region = (p["region"] or "").strip().lower()
         code = _REGION.get(region)
+        pin_code = state_from_pin(p["postcode"] or "")
+        if pin_code == "OTHER" and not code:
+            continue                      # PIN code of another state (Goa 403, Maharashtra 4xx, Odisha 75-77)
+        code = code or (pin_code if pin_code != "OTHER" else None)
         if region and not code:
             continue                      # address says another state (Goa, Maharashtra, Odisha...)
         religion = "jain" if re.search(r"jain|basadi", (p["cat"] or "") + name, re.I) else \
