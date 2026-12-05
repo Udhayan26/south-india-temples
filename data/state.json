@@ -882,7 +882,7 @@
   "osm:IN-TN:1819362": "2026-11-21T00:33:47",
   "osm:IN-TN:1819586": "2026-11-28T02:02:02",
   "osm:IN-TN:1819588": "2026-11-21T00:28:58",
-  "osm:IN-TN:1819589": "2026-11-04T00:06:16",
+  "osm:IN-TN:1819589": "2026-12-05T01:27:16",
   "osm:IN-TN:1819591": "2026-11-21T23:49:29",
   "osm:IN-TN:1819592": "2026-11-22T00:03:54",
   "osm:IN-TN:1819594": "2026-11-06T23:41:49",
@@ -1410,20 +1410,23 @@
  "errors": {
   "osm:IN-TG:7691426": "Expecting value: line 1 column 1 (char 0)",
   "osm:IN-TG:7700442": "Expecting value: line 1 column 1 (char 0)",
+  "osm:IN-TN:1819275": "Expecting value: line 1 column 1 (char 0)",
   "osm:IN-TN:1819318": "Expecting value: line 1 column 1 (char 0)",
   "sii:17/neighbors": "404 Client Error: Not Found for url: https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_17/neighbors.html"
  },
  "fail_count": {
-  "osm:IN-TG:7691426": 5,
-  "osm:IN-TG:7700442": 5,
-  "osm:IN-TN:1819318": 6,
-  "sii:17/neighbors": 33
+  "osm:IN-TG:7691426": 6,
+  "osm:IN-TG:7700442": 6,
+  "osm:IN-TN:1819275": 1,
+  "osm:IN-TN:1819318": 7,
+  "sii:17/neighbors": 34
  },
  "failed": {
-  "osm:IN-TG:7691426": "2026-12-03T19:59:08",
-  "osm:IN-TG:7700442": "2026-12-03T19:58:57",
-  "osm:IN-TN:1819318": "2026-12-03T19:59:18",
-  "sii:17/neighbors": "2026-12-03T19:59:43",
+  "osm:IN-TG:7691426": "2026-12-05T01:22:31",
+  "osm:IN-TG:7700442": "2026-12-05T01:22:20",
+  "osm:IN-TN:1819275": "2026-12-05T01:22:10",
+  "osm:IN-TN:1819318": "2026-12-05T01:22:41",
+  "sii:17/neighbors": "2026-12-05T01:22:56",
   "wikidata:IN-KA": "2026-10-22T17:26:48",
   "wikidata:IN-KL": "2026-10-22T17:20:32",
   "wikidata:IN-TN": "2026-10-22T17:14:17"
