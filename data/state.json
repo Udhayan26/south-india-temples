@@ -874,7 +874,7 @@
   "osm:IN-TN:1819275": "2026-12-06T00:38:27",
   "osm:IN-TN:1819276": "2026-11-28T02:13:34",
   "osm:IN-TN:1819317": "2026-11-21T00:40:49",
-  "osm:IN-TN:1819318": "2026-09-15T00:00:00",
+  "osm:IN-TN:1819318": "2026-12-08T06:20:45",
   "osm:IN-TN:1819319": "2026-11-28T02:08:10",
   "osm:IN-TN:1819320": "2026-11-21T23:45:17",
   "osm:IN-TN:1819322": "2026-11-28T02:20:10",
@@ -887,7 +887,7 @@
   "osm:IN-TN:1819592": "2026-11-22T00:03:54",
   "osm:IN-TN:1819594": "2026-11-06T23:41:49",
   "osm:IN-TN:1819595": "2026-11-28T02:19:08",
-  "osm:IN-TN:1819596": "2026-11-07T22:23:39",
+  "osm:IN-TN:1819596": "2026-12-08T06:22:06",
   "osm:IN-TN:1819597": "2026-11-08T22:40:39",
   "osm:IN-TN:1819598": "2026-12-01T09:18:05",
   "osm:IN-TN:1819599": "2026-11-29T00:16:41",
@@ -1410,23 +1410,23 @@
  "errors": {
   "osm:IN-TG:7691426": "Expecting value: line 1 column 1 (char 0)",
   "osm:IN-TG:7700442": "Expecting value: line 1 column 1 (char 0)",
-  "osm:IN-TN:1819318": "Expecting value: line 1 column 1 (char 0)",
+  "osm:IN-TN:1819323": "Expecting value: line 1 column 1 (char 0)",
   "osm:IN-TN:1819594": "Expecting value: line 1 column 1 (char 0)",
   "sii:17/neighbors": "404 Client Error: Not Found for url: https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_17/neighbors.html"
  },
  "fail_count": {
-  "osm:IN-TG:7691426": 8,
-  "osm:IN-TG:7700442": 8,
-  "osm:IN-TN:1819318": 9,
-  "osm:IN-TN:1819594": 1,
-  "sii:17/neighbors": 36
+  "osm:IN-TG:7691426": 9,
+  "osm:IN-TG:7700442": 9,
+  "osm:IN-TN:1819323": 1,
+  "osm:IN-TN:1819594": 2,
+  "sii:17/neighbors": 37
  },
  "failed": {
-  "osm:IN-TG:7691426": "2026-12-07T00:39:26",
-  "osm:IN-TG:7700442": "2026-12-07T00:39:16",
-  "osm:IN-TN:1819318": "2026-12-07T00:39:37",
-  "osm:IN-TN:1819594": "2026-12-07T00:39:05",
-  "sii:17/neighbors": "2026-12-07T00:39:52",
+  "osm:IN-TG:7691426": "2026-12-08T06:16:24",
+  "osm:IN-TG:7700442": "2026-12-08T06:16:14",
+  "osm:IN-TN:1819323": "2026-12-08T06:15:53",
+  "osm:IN-TN:1819594": "2026-12-08T06:16:03",
+  "sii:17/neighbors": "2026-12-08T06:16:39",
   "wikidata:IN-KA": "2026-10-22T17:26:48",
   "wikidata:IN-KL": "2026-10-22T17:20:32",
   "wikidata:IN-TN": "2026-10-22T17:14:17"
