@@ -1411,22 +1411,22 @@
   "osm:IN-TG:7700442": "Expecting value: line 1 column 1 (char 0)",
   "osm:IN-TN:1819323": "Expecting value: line 1 column 1 (char 0)",
   "osm:IN-TN:1819594": "Expecting value: line 1 column 1 (char 0)",
-  "osm:IN-TN:1819597": "Expecting value: line 1 column 1 (char 0)",
+  "osm:IN-TN:1819597": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
   "sii:17/neighbors": "404 Client Error: Not Found for url: https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_17/neighbors.html"
  },
  "fail_count": {
-  "osm:IN-TG:7700442": 10,
-  "osm:IN-TN:1819323": 2,
-  "osm:IN-TN:1819594": 3,
-  "osm:IN-TN:1819597": 1,
-  "sii:17/neighbors": 38
+  "osm:IN-TG:7700442": 11,
+  "osm:IN-TN:1819323": 3,
+  "osm:IN-TN:1819594": 4,
+  "osm:IN-TN:1819597": 2,
+  "sii:17/neighbors": 39
  },
  "failed": {
-  "osm:IN-TG:7700442": "2026-12-09T03:56:48",
-  "osm:IN-TN:1819323": "2026-12-09T03:56:27",
-  "osm:IN-TN:1819594": "2026-12-09T03:56:38",
-  "osm:IN-TN:1819597": "2026-12-09T03:56:17",
-  "sii:17/neighbors": "2026-12-09T03:57:03",
+  "osm:IN-TG:7700442": "2026-12-10T07:55:30",
+  "osm:IN-TN:1819323": "2026-12-10T07:55:09",
+  "osm:IN-TN:1819594": "2026-12-10T07:55:19",
+  "osm:IN-TN:1819597": "2026-12-10T07:55:24",
+  "sii:17/neighbors": "2026-12-10T07:55:56",
   "wikidata:IN-KA": "2026-10-22T17:26:48",
   "wikidata:IN-KL": "2026-10-22T17:20:32",
   "wikidata:IN-TN": "2026-10-22T17:14:17"
