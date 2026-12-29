@@ -1411,10 +1411,10 @@
   "sii:17/neighbors": "404 Client Error: Not Found for url: https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_17/neighbors.html"
  },
  "fail_count": {
-  "sii:17/neighbors": 58
+  "sii:17/neighbors": 59
  },
  "failed": {
-  "sii:17/neighbors": "2026-12-29T02:05:44",
+  "sii:17/neighbors": "2026-12-29T23:56:20",
   "wikidata:IN-KA": "2026-10-22T17:26:48",
   "wikidata:IN-KL": "2026-10-22T17:20:32",
   "wikidata:IN-TN": "2026-10-22T17:14:17"
