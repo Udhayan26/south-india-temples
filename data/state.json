@@ -768,7 +768,7 @@
   "osm:IN-AP:20181344": "2026-12-20T22:40:47",
   "osm:IN-AP:20182419": "2026-12-17T00:42:24",
   "osm:IN-AP:2022096": "2026-12-17T22:42:41",
-  "osm:IN-AP:2022097": "2026-11-30T01:27:17",
+  "osm:IN-AP:2022097": "2026-12-31T00:05:50",
   "osm:IN-AP:2022111": "2026-12-17T22:45:46",
   "osm:IN-AP:2022126": "2026-12-16T08:59:22",
   "osm:IN-AP:2022127": "2026-12-18T22:29:24",
@@ -1408,13 +1408,37 @@
   "wikidata:IN-TN:9602893": "2026-12-25T23:14:43"
  },
  "errors": {
+  "osm:IN-AP:13997864": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "osm:IN-AP:2022303": "504 from https://overpass.kumi.systems/api/interpreter",
+  "osm:IN-KA:2020528": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "osm:IN-KA:2020588": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "osm:IN-KA:2020589": "504 from https://overpass.kumi.systems/api/interpreter",
+  "osm:IN-KA:2020666": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "osm:IN-KA:2020723": "504 from https://overpass.kumi.systems/api/interpreter",
+  "osm:IN-TG:2022134": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by NewConnectionError(\"HTTPSConnection(host='overpass-api.de', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
   "sii:17/neighbors": "404 Client Error: Not Found for url: https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_17/neighbors.html"
  },
  "fail_count": {
-  "sii:17/neighbors": 59
+  "osm:IN-AP:13997864": 1,
+  "osm:IN-AP:2022303": 1,
+  "osm:IN-KA:2020528": 1,
+  "osm:IN-KA:2020588": 1,
+  "osm:IN-KA:2020589": 1,
+  "osm:IN-KA:2020666": 1,
+  "osm:IN-KA:2020723": 1,
+  "osm:IN-TG:2022134": 1,
+  "sii:17/neighbors": 60
  },
  "failed": {
-  "sii:17/neighbors": "2026-12-29T23:56:20",
+  "osm:IN-AP:13997864": "2026-12-31T00:03:16",
+  "osm:IN-AP:2022303": "2026-12-31T00:02:51",
+  "osm:IN-KA:2020528": "2026-12-31T00:02:50",
+  "osm:IN-KA:2020588": "2026-12-31T00:02:25",
+  "osm:IN-KA:2020589": "2026-12-31T00:02:00",
+  "osm:IN-KA:2020666": "2026-12-31T00:01:59",
+  "osm:IN-KA:2020723": "2026-12-31T00:02:26",
+  "osm:IN-TG:2022134": "2026-12-31T00:03:41",
+  "sii:17/neighbors": "2026-12-31T00:02:32",
   "wikidata:IN-KA": "2026-10-22T17:26:48",
   "wikidata:IN-KL": "2026-10-22T17:20:32",
   "wikidata:IN-TN": "2026-10-22T17:14:17"
